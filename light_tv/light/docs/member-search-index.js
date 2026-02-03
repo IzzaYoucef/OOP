@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"LightStringMain","l":"LightStringMain()","url":"%3Cinit%3E()"},{"p":"<Unnamed>","c":"LightStringMain","l":"main(String[])","url":"main(java.lang.String[])"}]

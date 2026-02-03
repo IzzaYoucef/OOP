@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "src",
+        "src\\vlille\\util",
+        "test"
+    ],
+    "java.project.referencedLibraries": [
+        "junit-console.jar"
+    ]
+}
