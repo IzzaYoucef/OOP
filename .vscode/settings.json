@@ -1,8 +1,0 @@
-{
-    "java.project.sourcePaths": [
-        "tp4\\test"
-    ],
-    "java.project.referencedLibraries": [
-        "tp4\\junit-console.jar"
-    ]
-}
